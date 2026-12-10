@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width">
@@ -28,12 +29,8 @@
         <h3>Why a Balanced Meal Matters</h3>
 
         <figure>
-          <img
-            src="https://images.unsplash.com/photo-1540420773420-3366772f4999?w=300&h=200&fit=crop"
-            alt="A balanced meal plate with fruits, vegetables, grains, and protein"
-            width="300"
-            height="200"
-          >
+          <img src="https://images.unsplash.com/photo-1540420773420-3366772f4999?w=300&h=200&fit=crop"
+            alt="A balanced meal plate with fruits, vegetables, grains, and protein" width="300" height="200">
           <figcaption>
             A balanced plate includes fruits, vegetables, grains, protein, and water.
           </figcaption>
@@ -56,12 +53,8 @@
         <h3>Smart Snack Choices</h3>
 
         <figure>
-          <img
-            src="https://images.unsplash.com/photo-1498837167922-ddd27525d352?w=300&h=200&fit=crop"
-            alt="Healthy snacks and fresh food ingredients"
-            width="300"
-            height="200"
-          >
+          <img src="https://images.unsplash.com/photo-1498837167922-ddd27525d352?w=300&h=200&fit=crop"
+            alt="Healthy snacks and fresh food ingredients" width="300" height="200">
           <figcaption>
             Healthy snacks can include fruits, nuts, yoghurt, or homemade food.
           </figcaption>
@@ -135,11 +128,7 @@
         Watch this video to understand how food choices can support a healthy lifestyle.
       </p>
 
-      <iframe
-        width="560"
-        height="315"
-        src="https://www.youtube.com/embed/xyQY8a-ng6g"
-        title="Nutrition Video"
+      <iframe width="560" height="315" src="https://www.youtube.com/embed/xyQY8a-ng6g" title="Nutrition Video"
         allowfullscreen>
       </iframe>
     </section>
@@ -173,4 +162,5 @@
   </footer>
 
 </body>
+
 </html>
